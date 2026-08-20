@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xenta — Modern Payments for Africa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.2.3/css/flag-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Announcement bar -->
+  <div class="announcement-bar">
+    <p>⚡ Built for African businesses — fast, secure payments that scale with you</p>
+  </div>
+
+  <!-- Nav -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-bars-staggered"></i>
+        <span>xenta</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+
+      <div class="nav-collapse">
+  <ul class="nav-links">
+    <li class="has-dropdown">
+      <a href="#" class="dropdown-trigger-desktop">Why Xenta <i class="fa-solid fa-chevron-down"></i></a>
+      <button type="button" class="dropdown-trigger-mobile">Why Xenta <i class="fa-solid fa-chevron-right toggle-icon"></i></button>
+
+      <div class="dropdown-menu dropdown-menu-mega">
+        <div class="dropdown-col">
+          <a href="#" class="dropdown-item">
+            <span class="dropdown-icon"><i class="fa-solid fa-trophy"></i></span>
+            <span>
+              <strong>Why Choose Xenta</strong>
+              <small>Over 200,000 businesses trust Xenta. Here's why.</small>
+            </span>
+          </a>
+          <a href="#" class="dropdown-item">
+            <span class="dropdown-icon"><i class="fa-solid fa-chart-line"></i></span>
+            <span>
+              <strong>Success Rates</strong>
+              <small>Get the best transaction success rates in the industry</small>
+            </span>
+          </a>
+          <a href="#" class="dropdown-item">
+            <span class="dropdown-icon"><i class="fa-solid fa-gift"></i></span>
+            <span>
+              <strong>Demo</strong>
+              <small>See the Xenta checkout and dashboard in action</small>
+            </span>
+          </a>
+        </div>
+
+        <div class="dropdown-col dropdown-col-links">
+          <p class="dropdown-label">Your Growth Stage</p>
+          <div class="dropdown-links-grid">
+            <a href="#">For Entrepreneurs</a>
+            <a href="#">For Corporates</a>
+            <a href="#">For Global Brands</a>
+            <a href="#">For Startups</a>
+          </div>
+
+          <p class="dropdown-label">Your Business Type</p>
+          <div class="dropdown-links-grid">
+            <a href="#">For Fintechs</a>
+            <a href="#">For Agencies</a>
+            <a href="#">For Schools</a>
+            <a href="#">For Betting</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li><a href="customers.html">Customers</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+
+    <li class="has-dropdown">
+      <a href="#" class="dropdown-trigger-desktop">Learn <i class="fa-solid fa-chevron-down"></i></a>
+      <button type="button" class="dropdown-trigger-mobile">Learn <i class="fa-solid fa-chevron-right toggle-icon"></i></button>
+
+      <div class="dropdown-menu dropdown-menu-simple">
+        <a href="#">Blog</a>
+        <a href="#">Guides</a>
+        <a href="#">Case Studies</a>
+        <a href="#">Webinars</a>
+      </div>
+    </li>
+  </ul>
+
+  <ul class="nav-links nav-links-secondary">
+    <li class="has-dropdown">
+      <a href="#" class="dropdown-trigger-desktop">Developers <i class="fa-solid fa-chevron-down"></i></a>
+      <button type="button" class="dropdown-trigger-mobile">Developers <i class="fa-solid fa-chevron-right toggle-icon"></i></button>
+
+      <div class="dropdown-menu dropdown-menu-simple">
+        <a href="#">API Reference</a>
+        <a href="#">Documentation</a>
+        <a href="#">Integrations</a>
+        <a href="#">Status Page</a>
+      </div>
+    </li>
+
+    <li class="has-dropdown">
+      <a href="#" class="dropdown-trigger-desktop">Support <i class="fa-solid fa-chevron-down"></i></a>
+      <button type="button" class="dropdown-trigger-mobile">Support <i class="fa-solid fa-chevron-right toggle-icon"></i></button>
+
+      <div class="dropdown-menu dropdown-menu-simple">
+        <a href="#">Help Center</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Community</a>
+      </div>
+    </li>
+
+    <li><a href="login.html" class="login-link">Login</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <div class="has-dropdown flag-switcher desktop-only">
+      <button class="icon-btn" aria-label="Change country">
+        <span class="fi fi-ng"></span>
+      </button>
+      <div class="dropdown-menu dropdown-menu-simple flag-dropdown">
+        <a href="#"><span class="fi fi-ng"></span> Nigeria</a>
+        <a href="#"><span class="fi fi-gh"></span> Ghana</a>
+        <a href="#"><span class="fi fi-za"></span> South Africa</a>
+        <a href="#"><span class="fi fi-ke"></span> Kenya</a>
+      </div>
+    </div>
+
+    <a href="signup.html" class="btn btn-primary desktop-only">Create free account</a>
+
+    <div class="mobile-cta-group">
+      <a href="signup.html" class="btn btn-create-mobile">Create free account</a>
+    </div>
+  </div>
+</div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="hero-intro">
+        <h1>Modern online and offline payments for Africa</h1>
+        <p>Xenta helps businesses in Africa get paid by anyone, anywhere in the world</p>
+
+        <div class="hero-cta">
+          <a href="#" class="btn btn-primary">Create a free account</a>
+          <a href="#" class="btn-link">or Contact Sales</a>
+        </div>
+        </div>
+
+        <div class="trust-bar">
+        <p>Trusted by over 200,000 businesses</p>
+        <div class="trust-logos">
+          <span class="client-chip"><i class="fa-solid fa-shop"></i> Retail</span>
+          <span class="client-chip"><i class="fa-solid fa-truck-fast"></i> Logistics</span>
+          <span class="client-chip"><i class="fa-solid fa-building-columns"></i> Banking</span>
+          <span class="client-chip"><i class="fa-solid fa-cart-shopping"></i> E-commerce</span>
+        </div>
+      </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-network">
+    <svg class="network-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+      <line class="network-line" x1="50" y1="50" x2="50" y2="12"></line>
+      <line class="network-line" x1="50" y1="50" x2="86" y2="38"></line>
+      <line class="network-line" x1="50" y1="50" x2="72" y2="81"></line>
+      <line class="network-line" x1="50" y1="50" x2="28" y2="81"></line>
+      <line class="network-line" x1="50" y1="50" x2="14" y2="38"></line>
+    </svg>
+
+    <div class="network-hub">
+      <i class="fa-solid fa-bolt"></i>
+      <span class="network-hub-ring"></span>
+    </div>
+
+    <div class="network-node" style="top: 12%; left: 50%;"><i class="fa-solid fa-credit-card"></i></div>
+    <div class="network-node" style="top: 38%; left: 86%;"><i class="fa-solid fa-building-columns"></i></div>
+    <div class="network-node" style="top: 81%; left: 72%;"><i class="fa-solid fa-mobile-screen-button"></i></div>
+    <div class="network-node" style="top: 81%; left: 28%;"><i class="fa-solid fa-signal"></i></div>
+    <div class="network-node" style="top: 38%; left: 14%;"><i class="fa-solid fa-globe"></i></div>
+  </div>
+</div>
+    </section>
+
+    <section class="features" id="features">
+
+  <!-- Block 1: media left, text + 2-col checklist right -->
+  <div class="feature-block">
+    <div class="feature-media">
+      <div class="card-stack">
+        <div class="card-shape card-shape-1"></div>
+        <div class="card-shape card-shape-2">
+          <div class="card-chip"></div>
+          <div class="card-number">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        <div class="card-network"></div>
+        </div>
+       <div class="card-shape card-shape-3"></div>
+    </div>
+    </div>
+
+    <div class="feature-text">
+      <h2>Delight customers with a seamless payments experience</h2>
+      <p>Give your customers modern, frictionless payments. Integrate Xenta once and let your customers pay you however they want.</p>
+
+      <div class="checklist-grid">
+        <div class="checklist-item"><i class="fa-solid fa-check"></i> Card</div>
+        <div class="checklist-item"><i class="fa-solid fa-check"></i> Apple Pay</div>
+        <div class="checklist-item"><i class="fa-solid fa-check"></i> Bank Account</div>
+        <div class="checklist-item"><i class="fa-solid fa-check"></i> Visa QR</div>
+        <div class="checklist-item"><i class="fa-solid fa-check"></i> Bank Transfer</div>
+        <div class="checklist-item"><i class="fa-solid fa-check"></i> Mobile Money</div>
+        <div class="checklist-item"><i class="fa-solid fa-check"></i> USSD</div>
+        <div class="checklist-item"><i class="fa-solid fa-check"></i> POS</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 2: text + single-col checklist left, static photo right -->
+  <div class="feature-block feature-block-reverse">
+    <div class="feature-media">
+      <img src="images/developer-api.jpg" alt="Developer working with Xenta's API" loading="lazy">
+    </div>
+
+    <div class="feature-text">
+      <h2>Build custom payments experiences with well-documented APIs</h2>
+      <p>Developers love our thorough, well-documented APIs that let you build everything from simple weekend projects to complex financial products serving thousands of customers.</p>
+
+      <ul class="checklist-list">
+        <li><i class="fa-solid fa-check"></i> Collect one-time and recurring payments from your app or website</li>
+        <li><i class="fa-solid fa-check"></i> Make instant transfers</li>
+        <li><i class="fa-solid fa-check"></i> Retrieve all your transaction and customer data</li>
+        <li><i class="fa-solid fa-check"></i> Verify the identity of customers</li>
+      </ul>
+
+      <a href="#" class="feature-link">
+        <span class="feature-link-icon"><i class="fa-solid fa-chevron-right"></i></span>
+        Xenta API Quickstart
+      </a>
+    </div>
+  </div>
+
+  <!-- Block 3: media left, two stacked text items right -->
+  <div class="feature-block feature-block-panel">
+    <div class="feature-media">
+      <div class="radar-panel">
+      <div class="radar-visual">
+  <div class="radar-screen">
+    <div class="radar-grid-ring radar-grid-ring-1"></div>
+    <div class="radar-grid-ring radar-grid-ring-2"></div>
+    <div class="radar-crosshair-h"></div>
+    <div class="radar-crosshair-v"></div>
+    <div class="radar-sweep"></div>
+    </div>
+    </div>
+      </div>
+  </div>
+
+    <div class="feature-text feature-text-stacked">
+      <div class="feature-text-item">
+        <h2>Protect yourself and your customers with advanced fraud detection</h2>
+        <p>Xenta's combination of automated and manual fraud systems protect you from fraudulent transactions and associated chargeback claims.</p>
+      </div>
+
+      <div class="feature-text-item">
+        <h2>Detailed reporting for accounting, reconciliation, and audits</h2>
+        <p>Understand your customers' purchase patterns and do easy reconciliations with a robust data dashboard and easy exports.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="audience-section">
+  <div class="section-intro">
+    <h2>Trusted by 200,000+ businesses</h2>
+    <p>Thousands of organizations of all sizes trust Xenta to grow their business.</p>
+  </div>
+
+  <div class="audience-grid">
+    <div class="audience-card">
+      <div class="audience-icon"><i class="fa-solid fa-earth-africa"></i></div>
+      <h3>Xenta for Global Brands</h3>
+      <p>We help global brands accept payments from across Africa.</p>
+      <a href="#" class="feature-link">
+        <span class="feature-link-icon"><i class="fa-solid fa-chevron-right"></i></span>
+        Learn More
+      </a>
+    </div>
+
+    <div class="audience-card">
+      <div class="audience-icon"><i class="fa-solid fa-rocket"></i></div>
+      <h3>Xenta for Entrepreneurs</h3>
+      <p>From startup to scale-up, we support you at every stage of growth.</p>
+      <a href="#" class="feature-link">
+        <span class="feature-link-icon"><i class="fa-solid fa-chevron-right"></i></span>
+        Learn More
+      </a>
+    </div>
+
+    <div class="audience-card">
+      <div class="audience-icon"><i class="fa-solid fa-building"></i></div>
+      <h3>Xenta for Large Organizations</h3>
+      <p>Xenta helps large corporate and government organizations get paid quickly and securely.</p>
+      <a href="#" class="feature-link">
+        <span class="feature-link-icon"><i class="fa-solid fa-chevron-right"></i></span>
+        Learn More
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="logo-wall-section">
+  <div class="section-intro">
+    <h2>Powering growth for amazing businesses</h2>
+    <p>Xenta is a growth engine for a new generation of innovative, forward-looking organizations operating in Africa.</p>
+  </div>
+
+  <div class="logo-grid">
+    <div class="logo-item"><i class="fa-solid fa-plane"></i> Skyline Air</div>
+    <div class="logo-item"><i class="fa-solid fa-film"></i> Cinehall</div>
+    <div class="logo-item"><i class="fa-solid fa-piggy-bank"></i> Vaultly</div>
+    <div class="logo-item"><i class="fa-solid fa-bus"></i> Metro Transit</div>
+    <div class="logo-item"><i class="fa-solid fa-bolt"></i> Nexa</div>
+    <div class="logo-item"><i class="fa-solid fa-pizza-slice"></i> Domino Bites</div>
+    <div class="logo-item"><i class="fa-solid fa-signal"></i> Reach Telecom</div>
+    <div class="logo-item"><i class="fa-solid fa-building-columns"></i> Cityline Revenue</div>
+    <div class="logo-item"><i class="fa-solid fa-car"></i> Swiftly</div>
+    <div class="logo-item"><i class="fa-solid fa-dice"></i> Wagerly</div>
+    <div class="logo-item"><i class="fa-solid fa-cubes"></i> Carbonyx</div>
+    <div class="logo-item"><i class="fa-solid fa-water"></i> Streamly</div>
+  </div>
+</section>
+
+<section class="partners-section">
+  <div class="section-intro">
+    <h2>Backed by strong global partners</h2>
+    <p>Xenta is backed by notable investors as well as some of the best payments companies on the planet.</p>
+  </div>
+
+  <div class="partners-grid">
+    <div class="partner-card">
+      <div class="partner-logo">Novabank</div>
+      <p class="partner-quote">Xenta is highly technical and fanatically customer oriented. We're excited to back such people in one of the world's fastest-growing regions.</p>
+      <div class="partner-person">
+        <div class="avatar-initials">A</div>
+        <div>
+          <strong>Amara Chukwu</strong>
+          <small>CEO, Novabank</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="partner-card">
+      <div class="partner-logo">Meridian</div>
+      <p class="partner-quote">Our investment in Xenta aligns with what we look for — investments that extend our reach into the global commerce ecosystem.</p>
+      <div class="partner-person">
+        <div class="avatar-initials">D</div>
+        <div>
+          <strong>David Osei</strong>
+          <small>Head of Partnerships, Meridian</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="partner-card">
+      <div class="partner-logo">Forge Capital</div>
+      <p class="partner-quote">Xenta leads the charge of great companies coming out of Africa, powering modern payments for an entire continent.</p>
+      <div class="partner-person">
+        <div class="avatar-initials">T</div>
+        <div>
+          <strong>Tolu Bankole</strong>
+          <small>Partner, Forge Capital</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <h2>Start accepting payments in just 30 minutes</h2>
+  <a href="signup.html" class="btn btn-primary btn-large">Create free account</a>
+</section>
+  </main>
+  
+  <footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <p class="footer-heading">Contact</p>
+      <a href="mailto:hello@xenta.com" class="footer-email">hello@xenta.com</a>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Lagos</p>
+      <p>12 Adeola Odeku Street,<br>Victoria Island,<br>Lagos, Nigeria</p>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Nairobi</p>
+      <p>The Pavilion, 1st Floor,<br>Lower Kabete Road,<br>Nairobi, Kenya</p>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Cape Town</p>
+      <p>Unit 6, 22Fifty Building,<br>Jamieson Street,<br>Cape Town, South Africa</p>
+    </div>
+  </div>
+
+  <div class="footer-sitemap">
+    <div class="footer-col">
+      <p class="footer-heading">Company</p>
+      <a href="#">Why Xenta</a>
+      <a href="products.html">Customers</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="#">Learn</a>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Developers</p>
+      <a href="#">API Reference</a>
+      <a href="#">Documentation</a>
+      <a href="#">Integrations</a>
+      <a href="#">Status Page</a>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Support</p>
+      <a href="#">Help Center</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Community</a>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Business Type</p>
+      <a href="#">For Fintechs</a>
+      <a href="#">For Agencies</a>
+      <a href="#">For Schools</a>
+      <a href="#">For Betting</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Xenta. All rights reserved.</p>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
